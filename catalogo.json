@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "sequencia": 1,
+  "sequencia": 2,
   "apps": [
     {
       "id": "tarefas",
@@ -26,6 +26,56 @@
       "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/tarefas-1.0.0/tarefas-1.0.0.zip",
       "tamanho": 299647,
       "sha256": "214b618eb73ed5fd6e07d19f7fe413a274acfdd983d62dff394e8243eec4c7e5"
+    },
+    {
+      "id": "retsend",
+      "nome": {
+        "pt-BR": "Retsend",
+        "en": "Retsend",
+        "es": "Retsend"
+      },
+      "frase": {
+        "pt-BR": "Troque arquivos com o celular e o PC pelo Wi-Fi.",
+        "en": "Exchange files with your phone and PC over Wi-Fi.",
+        "es": "Intercambia archivos con el móvil y el PC por Wi-Fi."
+      },
+      "descricao": {
+        "pt-BR": "Troca arquivos com o celular e o PC pelo Wi-Fi, com o app LocalSend. Os dois precisam estar na mesma rede.",
+        "en": "Exchange files with your phone and PC over Wi-Fi, using the LocalSend app. Both must be on the same network.",
+        "es": "Intercambia archivos con el móvil y el PC por Wi-Fi, con la app LocalSend. Ambos deben estar en la misma red."
+      },
+      "categoria": "utilidades",
+      "versao": "1.0.0",
+      "licenca": "GPL-3.0",
+      "tamanho_instalado": 16633701,
+      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/retsend-1.0.0/retsend-1.0.0.zip",
+      "tamanho": 8671815,
+      "sha256": "2e465774db4994ec1b4cdc83fc8e229d0047a1a622e5e6b78af89bc4203f1334"
+    },
+    {
+      "id": "omniscale",
+      "nome": {
+        "pt-BR": "Omniscale",
+        "en": "Omniscale",
+        "es": "Omniscale"
+      },
+      "frase": {
+        "pt-BR": "Acesse o console de fora de casa.",
+        "en": "Reach the console away from home.",
+        "es": "Accede a la consola fuera de casa."
+      },
+      "descricao": {
+        "pt-BR": "Acesse o console e o PC de fora de casa, com a sua conta do Tailscale. Usa o programa oficial do Tailscale, sem alteração.",
+        "en": "Reach the console and your PC away from home, with your Tailscale account. Uses the official Tailscale program, unmodified.",
+        "es": "Accede a la consola y al PC fuera de casa, con tu cuenta de Tailscale. Usa el programa oficial de Tailscale, sin cambios."
+      },
+      "categoria": "utilidades",
+      "versao": "1.0.0",
+      "licenca": "GPL-3.0 e BSD-3-Clause",
+      "tamanho_instalado": 73929997,
+      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/omniscale-1.0.0/omniscale-1.0.0.zip",
+      "tamanho": 37663734,
+      "sha256": "8497ef6f25d4b18d3d95a67f933df078affe787d217c3133241816bffb96267d"
     }
   ]
 }
