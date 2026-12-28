@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "sequencia": 2,
+  "sequencia": 3,
   "apps": [
     {
       "id": "tarefas",
@@ -76,6 +76,56 @@
       "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/omniscale-1.0.0/omniscale-1.0.0.zip",
       "tamanho": 37663734,
       "sha256": "8497ef6f25d4b18d3d95a67f933df078affe787d217c3133241816bffb96267d"
+    },
+    {
+      "id": "moonlight",
+      "nome": {
+        "pt-BR": "Moonlight",
+        "en": "Moonlight",
+        "es": "Moonlight"
+      },
+      "frase": {
+        "pt-BR": "Jogue os jogos do seu PC pela rede de casa.",
+        "en": "Play your PC games over your home network.",
+        "es": "Juega a los juegos de tu PC por la red de casa."
+      },
+      "descricao": {
+        "pt-BR": "Joga os jogos do seu PC pela rede de casa. Precisa do Sunshine aberto no PC e de um Wi-Fi bom. Desinstalar apaga o pareamento com o PC.",
+        "en": "Plays the games on your PC over your home network. Needs Sunshine running on the PC and good Wi-Fi. Uninstalling erases the pairing with the PC.",
+        "es": "Juega a los juegos de tu PC por la red de casa. Necesita Sunshine abierto en el PC y un buen Wi-Fi. Al desinstalar se borra la vinculación con el PC."
+      },
+      "categoria": "jogos",
+      "versao": "1.0.0",
+      "licenca": "GPL-3.0",
+      "tamanho_instalado": 427189,
+      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/moonlight-1.0.0/moonlight-1.0.0.zip",
+      "tamanho": 203198,
+      "sha256": "b79d2cec78df115c7f5ef7919f321e5aec677a071874877a29843af1ed2c027c"
+    },
+    {
+      "id": "omnitorrent",
+      "nome": {
+        "pt-BR": "OmniTorrent",
+        "en": "OmniTorrent",
+        "es": "OmniTorrent"
+      },
+      "frase": {
+        "pt-BR": "Baixe torrents direto para o cartão.",
+        "en": "Download torrents straight to the card.",
+        "es": "Descarga torrents directamente en la tarjeta."
+      },
+      "descricao": {
+        "pt-BR": "Baixa torrents para a pasta downloads do cartão, por link magnet ou arquivo .torrent. Continua enquanto o menu está aberto e para durante os jogos.",
+        "en": "Downloads torrents to the card’s downloads folder, from a magnet link or .torrent file. It keeps going while the menu is open and stops during games.",
+        "es": "Descarga torrents en la carpeta downloads de la tarjeta, con un enlace magnet o un archivo .torrent. Sigue mientras el menú está abierto y se detiene durante los juegos."
+      },
+      "categoria": "utilidades",
+      "versao": "1.0.0",
+      "licenca": "GPL-3.0",
+      "tamanho_instalado": 4592080,
+      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/omnitorrent-1.0.0/omnitorrent-1.0.0.zip",
+      "tamanho": 1641111,
+      "sha256": "3011b8d8187aca30815205aa3f2c777d002d7a564e680af5d682b21f52454c62"
     }
   ]
 }
