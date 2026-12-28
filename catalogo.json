@@ -1,0 +1,31 @@
+{
+  "versao": 1,
+  "sequencia": 1,
+  "apps": [
+    {
+      "id": "tarefas",
+      "nome": {
+        "pt-BR": "Tarefas",
+        "en": "Tarefas",
+        "es": "Tarefas"
+      },
+      "frase": {
+        "pt-BR": "Anote o que precisa fazer e marque o que já fez.",
+        "en": "Write down what you need to do and tick what is done.",
+        "es": "Anota lo que tienes que hacer y marca lo que ya hiciste."
+      },
+      "descricao": {
+        "pt-BR": "Anote o que precisa fazer e marque o que já fez. As tarefas ficam no cartão e saem junto com o app se você desinstalar.",
+        "en": "Write down what you need to do and tick what is done. Tasks stay on the card and are removed with the app if you uninstall it.",
+        "es": "Anota lo que tienes que hacer y marca lo que ya hiciste. Las tareas se quedan en la tarjeta y se borran con la app si la desinstalas."
+      },
+      "categoria": "utilidades",
+      "versao": "1.0.0",
+      "licenca": "GPL-3.0",
+      "tamanho_instalado": 326405,
+      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/tarefas-1.0.0/tarefas-1.0.0.zip",
+      "tamanho": 299647,
+      "sha256": "214b618eb73ed5fd6e07d19f7fe413a274acfdd983d62dff394e8243eec4c7e5"
+    }
+  ]
+}
