@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "sequencia": 3,
+  "sequencia": 4,
   "apps": [
     {
       "id": "tarefas",
@@ -28,11 +28,11 @@
       "sha256": "214b618eb73ed5fd6e07d19f7fe413a274acfdd983d62dff394e8243eec4c7e5"
     },
     {
-      "id": "retsend",
+      "id": "omnisend",
       "nome": {
-        "pt-BR": "Retsend",
-        "en": "Retsend",
-        "es": "Retsend"
+        "pt-BR": "Omnisend",
+        "en": "Omnisend",
+        "es": "Omnisend"
       },
       "frase": {
         "pt-BR": "Troque arquivos com o celular e o PC pelo Wi-Fi.",
@@ -47,10 +47,10 @@
       "categoria": "utilidades",
       "versao": "1.0.0",
       "licenca": "GPL-3.0",
-      "tamanho_instalado": 16633701,
-      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/retsend-1.0.0/retsend-1.0.0.zip",
-      "tamanho": 8671815,
-      "sha256": "2e465774db4994ec1b4cdc83fc8e229d0047a1a622e5e6b78af89bc4203f1334"
+      "tamanho_instalado": 116825,
+      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/omnisend-1.0.0/omnisend-1.0.0.zip",
+      "tamanho": 58956,
+      "sha256": "6c8d40ea311acd083e4fdcd74edfbe88c0ea4360fd9ec6f264e9fefdd5f2f336"
     },
     {
       "id": "omniscale",
