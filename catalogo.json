@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "sequencia": 4,
+  "sequencia": 5,
   "apps": [
     {
       "id": "tarefas",
@@ -126,6 +126,106 @@
       "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/omnitorrent-1.0.0/omnitorrent-1.0.0.zip",
       "tamanho": 1641111,
       "sha256": "3011b8d8187aca30815205aa3f2c777d002d7a564e680af5d682b21f52454c62"
+    },
+    {
+      "id": "zimlite",
+      "nome": {
+        "pt-BR": "Zimlite",
+        "en": "Zimlite",
+        "es": "Zimlite"
+      },
+      "frase": {
+        "pt-BR": "Leia a Wikipédia inteira sem internet.",
+        "en": "Read all of Wikipedia without internet.",
+        "es": "Lee toda la Wikipedia sin internet."
+      },
+      "descricao": {
+        "pt-BR": "Abre bibliotecas no formato ZIM, como Wikipédia, Wikcionário e Wikilivros. Você baixa os conteúdos de graça em library.kiwix.org e copia para o cartão.",
+        "en": "Opens libraries in ZIM format, such as Wikipedia, Wiktionary and Wikibooks. You download the content for free from library.kiwix.org and copy it to the card.",
+        "es": "Abre bibliotecas en formato ZIM, como Wikipedia, Wikcionario y Wikilibros. Descargas los contenidos gratis en library.kiwix.org y los copias a la tarjeta."
+      },
+      "categoria": "utilidades",
+      "versao": "0.3.0",
+      "licenca": "GPL-3.0",
+      "tamanho_instalado": 21537982,
+      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/zimlite-0.3.0/zimlite-0.3.0.zip",
+      "tamanho": 9773978,
+      "sha256": "e449932435c7bf34d0d237fa3983a9d2507b77fac953e29a5ced712cff0accb6"
+    },
+    {
+      "id": "grafx2",
+      "nome": {
+        "pt-BR": "GrafX2",
+        "en": "GrafX2",
+        "es": "GrafX2"
+      },
+      "frase": {
+        "pt-BR": "Desenhe em pixel art com 256 cores.",
+        "en": "Draw pixel art with 256 colors.",
+        "es": "Dibuja pixel art con 256 colores."
+      },
+      "descricao": {
+        "pt-BR": "Programa de desenho inspirado nos clássicos do Amiga, com muitas ferramentas e efeitos. Serve para pixel art e gráficos de jogos.",
+        "en": "A paint program inspired by the Amiga classics, with many tools and effects. Good for pixel art and game graphics.",
+        "es": "Programa de dibujo inspirado en los clásicos de Amiga, con muchas herramientas y efectos. Sirve para pixel art y gráficos de juegos."
+      },
+      "categoria": "utilidades",
+      "versao": "2.9",
+      "licenca": "GPL-2.0",
+      "tamanho_instalado": 9954055,
+      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/grafx2-2.9/grafx2-2.9.zip",
+      "tamanho": 4226431,
+      "sha256": "a843c9a3eb79b3e2a9446dbec8700c8b4188650885288148c077c208b6e7f418"
+    },
+    {
+      "id": "dtrk",
+      "nome": {
+        "pt-BR": "D-TRK",
+        "en": "D-TRK",
+        "es": "D-TRK"
+      },
+      "frase": {
+        "pt-BR": "Componha músicas em 16 trilhas.",
+        "en": "Compose music on 16 tracks.",
+        "es": "Compón música en 16 pistas."
+      },
+      "descricao": {
+        "pt-BR": "Um tracker completo com sintetizador de 64 vozes, baterias, sons de chip e amostras WAV. Exporta a música pronta em WAV. Ocupa cerca de 264 MB depois de aberto; a primeira abertura demora cerca de 30 segundos.",
+        "en": "A complete tracker with a 64-voice synthesizer, drums, chip sounds and WAV samples. Exports the finished song as WAV. It takes up about 264 MB once opened; the first launch takes about 30 seconds.",
+        "es": "Un tracker completo con sintetizador de 64 voces, baterías, sonidos de chip y muestras WAV. Exporta la canción terminada en WAV. Ocupa unos 264 MB después de abrirlo; la primera apertura tarda unos 30 segundos."
+      },
+      "categoria": "utilidades",
+      "versao": "2.2.4",
+      "licenca": "GPL-3.0",
+      "tamanho_instalado": 3554661,
+      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/dtrk-2.2.4/dtrk-2.2.4.zip",
+      "tamanho": 1609298,
+      "sha256": "f3b5f6542568ef7e965facdb5ade620b9e593517f5b6512d3a5e3b74d908398e"
+    },
+    {
+      "id": "musudoku",
+      "nome": {
+        "pt-BR": "muSudoku",
+        "en": "muSudoku",
+        "es": "muSudoku"
+      },
+      "frase": {
+        "pt-BR": "Sudoku do fácil ao mestre, com dicas explicadas.",
+        "en": "Sudoku from easy to master, with explained hints.",
+        "es": "Sudoku de fácil a maestro, con pistas explicadas."
+      },
+      "descricao": {
+        "pt-BR": "Cria os desafios no próprio console, sempre com uma única solução. Tem anotações a lápis, desfazer, estatísticas e nove temas.",
+        "en": "Creates the puzzles on the console, each with exactly one solution. It has pencil notes, undo, statistics and nine themes.",
+        "es": "Crea los retos en la propia consola, siempre con una única solución. Tiene notas a lápiz, deshacer, estadísticas y nueve temas."
+      },
+      "categoria": "jogos",
+      "versao": "1.3.3",
+      "licenca": "MIT",
+      "tamanho_instalado": 454632,
+      "zip": "https://github.com/omnios-r36s/omnios-store/releases/download/musudoku-1.3.3/musudoku-1.3.3.zip",
+      "tamanho": 240406,
+      "sha256": "c93c51cc9e5dc4c833a996117d5f4164642a03e0ecbbd196afdbb93667f33e58"
     }
   ]
 }
